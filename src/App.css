@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #e8e4ff, #d5e8ff);
+  font-family: Arial, sans-serif;
+}
+
+.counter-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 45px 35px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 20px 60px rgba(70, 60, 140, 0.13);
+}
+
+.counter-tag {
+  color: #7662dc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.counter-card h1 {
+  margin-top: 18px;
+  color: #20203a;
+  font-size: 32px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #9292a5;
+  font-size: 14px;
+}
+
+.counter-number {
+  margin: 35px 0;
+  color: #6954d5;
+  font-size: 85px;
+  font-weight: 700;
+}
+
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.counter-buttons button {
+  width: 65px;
+  height: 60px;
+  border: none;
+  border-radius: 15px;
+  font-size: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.minus-btn {
+  color: #6954d5;
+  background: #efedff;
+}
+
+.plus-btn {
+  color: white;
+  background: #6954d5;
+}
+
+.counter-buttons button:hover {
+  transform: translateY(-4px);
+}
+
+.reset-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  border: 1px solid #e5e3f2;
+  border-radius: 12px;
+  color: #55516c;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset-btn:hover {
+  background: #f5f3ff;
+}
+
+@media (max-width: 480px) {
+  .counter-card {
+    padding: 35px 22px;
+  }
+
+  .counter-card h1 {
+    font-size: 27px;
+  }
+
+  .counter-number {
+    font-size: 70px;
+  }
+}
+.theme-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 20px;
+  background: #efedff;
+  color: #6954d5;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+body.dark-mode {
+  background: #171729;
+}
+
+body.dark-mode .app {
+  background: linear-gradient(135deg, #171729, #292747);
+}
+
+body.dark-mode .counter-card {
+  background: #25243b;
+}
+
+body.dark-mode .counter-card h1 {
+  color: #ffffff;
+}
+
+body.dark-mode .subtitle {
+  color: #c1bfd2;
+}
+
+body.dark-mode .reset-btn {
+  background: #34324e;
+  color: #ffffff;
+  border-color: #484564;
+}
